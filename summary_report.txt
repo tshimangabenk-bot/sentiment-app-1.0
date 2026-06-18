@@ -1,0 +1,31 @@
+CUSTOMER REVIEW SENTIMENT ANALYSIS - SUMMARY REPORT
+====================================================
+Total reviews analyzed: 20
+Average sentiment score: 0.238
+
+Sentiment breakdown:
+  Positive  :  13 ( 65.0%)
+  Neutral   :   0 (  0.0%)
+  Negative  :   7 ( 35.0%)
+
+Sentiment by product:
+  Bluetooth Speaker: Positive: 2, Neutral: 0, Negative: 0
+  Coffee Maker: Positive: 1, Neutral: 0, Negative: 1
+  Desk Lamp: Positive: 2, Neutral: 0, Negative: 0
+  External Hard Drive: Positive: 1, Neutral: 0, Negative: 1
+  Laptop Stand: Positive: 2, Neutral: 0, Negative: 0
+  Office Chair: Positive: 1, Neutral: 0, Negative: 1
+  Phone Case: Positive: 1, Neutral: 0, Negative: 1
+  Smart Watch: Positive: 1, Neutral: 0, Negative: 1
+  Wireless Headphones: Positive: 1, Neutral: 0, Negative: 1
+  Wireless Mouse: Positive: 1, Neutral: 0, Negative: 1
+
+Most negative reviews:
+  #6 (Coffee Maker, score=-0.74): Horrible experience. The machine broke on first use and I had to return it immed...
+  #18 (External Hard Drive, score=-0.72): Drive failed after two weeks and I lost important files. Avoid this product....
+  #11 (Wireless Mouse, score=-0.65): Stopped responding within a week. Very disappointed with the durability....
+
+Most positive reviews:
+  #1 (Wireless Headphones, score=0.93): Absolutely love these headphones! The sound quality is amazing and battery life ...
+  #16 (Phone Case, score=0.90): Fits perfectly and looks great. Good protection without adding bulk....
+  #14 (Desk Lamp, score=0.84): Love the design and the adjustable arm. Perfect for my home office....

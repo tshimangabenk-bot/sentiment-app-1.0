@@ -1,0 +1,21 @@
+review_id,customer_name,product,review_text,date
+1,Alice Johnson,Wireless Headphones,"Absolutely love these headphones! The sound quality is amazing and battery life is great.",2026-05-01
+2,Brian Smith,Wireless Headphones,"Terrible product. Stopped working after two days and customer service was unhelpful.",2026-05-02
+3,Carla Mendes,Smart Watch,"It's okay, does what it says but nothing special. Battery drains faster than expected.",2026-05-03
+4,David Lee,Smart Watch,"Best purchase I've made this year! The fitness tracking is incredibly accurate.",2026-05-04
+5,Emma Wilson,Coffee Maker,"Decent coffee maker for the price. Setup was easy but the carafe leaks slightly.",2026-05-05
+6,Frank Brown,Coffee Maker,"Horrible experience. The machine broke on first use and I had to return it immediately.",2026-05-06
+7,Grace Kim,Bluetooth Speaker,"Great sound and very portable. Highly recommend to anyone looking for a travel speaker.",2026-05-07
+8,Henry Davis,Bluetooth Speaker,"Average speaker, sound is muddy at high volumes. Not worth the price honestly.",2026-05-08
+9,Isabel Garcia,Laptop Stand,"This is fine, nothing to complain about. Does the job as expected.",2026-05-09
+10,Jack Thompson,Laptop Stand,"Excellent build quality and very sturdy. Wish I had bought this sooner!",2026-05-10
+11,Karen White,Wireless Mouse,"Stopped responding within a week. Very disappointed with the durability.",2026-05-11
+12,Liam Martin,Wireless Mouse,"Smooth tracking and comfortable grip. Works perfectly with my laptop.",2026-05-12
+13,Maria Rodriguez,Desk Lamp,"The lamp is nice but the brightness levels are limited and a bit dim.",2026-05-13
+14,Noah Anderson,Desk Lamp,"Love the design and the adjustable arm. Perfect for my home office.",2026-05-14
+15,Olivia Clark,Phone Case,"Cracked after one drop from a low height. Not durable at all.",2026-05-15
+16,Peter Lewis,Phone Case,"Fits perfectly and looks great. Good protection without adding bulk.",2026-05-16
+17,Quinn Walker,External Hard Drive,"Fast transfer speeds and quiet operation. Very satisfied with this purchase.",2026-05-17
+18,Rachel Hall,External Hard Drive,"Drive failed after two weeks and I lost important files. Avoid this product.",2026-05-18
+19,Sam Young,Office Chair,"Comfortable for long hours but assembly instructions were confusing.",2026-05-19
+20,Tina King,Office Chair,"Amazing chair! My back pain has improved significantly since using it.",2026-05-20
